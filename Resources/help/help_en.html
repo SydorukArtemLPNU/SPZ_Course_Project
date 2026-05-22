@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>V&M Viewer — Help</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 20px; line-height: 1.5; color: #1a1a1a; }
+  h1 { font-size: 22px; margin-bottom: 6px; }
+  h2 { font-size: 16px; margin-top: 22px; border-bottom: 1px solid #ddd; padding-bottom: 3px; }
+  code, kbd { background: #f1f1f1; padding: 1px 5px; border-radius: 3px; font-family: Consolas, monospace; font-size: 12px; }
+  kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+  ul li { margin-bottom: 4px; }
+  table { border-collapse: collapse; margin-top: 6px; }
+  th, td { padding: 4px 10px; border: 1px solid #e0e0e0; text-align: left; }
+  th { background: #f6f6f6; }
+</style>
+</head><body>
+
+<h1>V&M Viewer — Help</h1>
+<p>The application collects and displays detailed information about the video subsystem
+of a Windows 10/11 computer: video adapters, drivers, monitors, supported display
+modes, graphics APIs and basic monitor diagnostics.</p>
+
+<h2>Overview tab</h2>
+<p>Tree view of all detected GPU and Display devices with their live sensors
+(temperatures, clock frequencies, GPU/memory load, VRAM usage). Use this for
+quick at-a-glance status.</p>
+
+<h2>Display tab</h2>
+<ul>
+  <li><b>Video Adapters</b> — vendor, driver version/date, video processor,
+    dedicated VRAM, memory type, PNP device ID, current resolution.</li>
+  <li><b>Monitors</b> — EDID identity (manufacturer code, model, serial,
+    production year), physical size in cm and diagonal in inches, preferred
+    (native) resolution, maximum refresh rate.</li>
+  <li><b>Available Display Modes</b> — full list of resolutions, refresh rates
+    and color depths returned by <code>EnumDisplaySettingsEx</code> for each
+    attached display device.</li>
+  <li><b>Graphics APIs</b> — installed DirectX, OpenGL and Vulkan versions.</li>
+  <li><b>Configuration Issues</b> — automatic detection of common problems
+    (non-native resolution, low refresh rate, generic Microsoft Basic Display
+    Adapter driver, outdated driver).</li>
+</ul>
+
+<h2>Monitor Diagnostics tab</h2>
+<p>Press <b>Launch Fullscreen Diagnostics</b> (or <kbd>F2</kbd>) to enter
+a fullscreen test mode. Hotkeys:</p>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td><kbd>1</kbd> — <kbd>5</kbd></td><td>Solid White / Black / Red / Green / Blue</td></tr>
+  <tr><td><kbd>6</kbd></td><td>Black-to-white gradient (banding check)</td></tr>
+  <tr><td><kbd>7</kbd></td><td>16-step grayscale (contrast / black level)</td></tr>
+  <tr><td><kbd>8</kbd></td><td>Checkerboard (sharpness / pixel mapping)</td></tr>
+  <tr><td><kbd>9</kbd></td><td>Geometry grid + circle (geometry / convergence)</td></tr>
+  <tr><td><kbd>0</kbd></td><td>SMPTE-like color bars</td></tr>
+  <tr><td><kbd>P</kbd></td><td>R/G/B cycle (1 sec each) — stuck-pixel detector</td></tr>
+  <tr><td><kbd>←</kbd> / <kbd>→</kbd> / <kbd>Space</kbd></td><td>Previous / Next pattern</td></tr>
+  <tr><td><kbd>H</kbd></td><td>Hide / show overlay hint</td></tr>
+  <tr><td><kbd>Esc</kbd> or <kbd>Q</kbd></td><td>Close diagnostics</td></tr>
+</table>
+
+<h2>Settings tab</h2>
+<ul>
+  <li><b>Language</b> — switch UI between English and Ukrainian (uk-UA).</li>
+  <li><b>Theme</b> — Light / Dark color scheme.</li>
+  <li><b>Auto-refresh interval</b> — how often live sensors are polled.</li>
+  <li><b>Show real-time plot</b> — overlay an OxyPlot chart on the Overview tab.</li>
+</ul>
+
+<h2>Saving reports</h2>
+<p><b>File → Save Report</b> (<kbd>Ctrl+S</kbd>) exports the entire collected
+state into one of four formats:</p>
+<ul>
+  <li><b>TXT</b> — plain text, ideal for quick inspection.</li>
+  <li><b>JSON</b> — machine-readable, for further processing.</li>
+  <li><b>HTML</b> — self-contained, opens in any browser.</li>
+  <li><b>PDF</b> — A4 portrait, printable / archivable.</li>
+</ul>
+
+<h2>Portable usage</h2>
+<p>The application is portable: drop the folder anywhere, launch
+<code>VMViewer.exe</code>. All settings are saved in
+<code>VMViewer.config</code> next to the executable. No installer or
+elevated rights required.</p>
+
+<p style="color:#888; font-size:11px; margin-top:30px;">
+КП Сидорук А.В., КІ-304.
+</p>
+</body></html>

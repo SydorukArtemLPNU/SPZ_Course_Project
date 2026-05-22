@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <data name="AppTitle"><value>V&amp;M Viewer</value></data>
+
+  <data name="TabOverview"><value>Overview</value></data>
+  <data name="TabDisplay"><value>Display</value></data>
+  <data name="TabDiagnostics"><value>Monitor Diagnostics</value></data>
+  <data name="TabSettings"><value>Settings</value></data>
+
+  <data name="MenuFile"><value>File</value></data>
+  <data name="MenuFileSaveReport"><value>Save Report...</value></data>
+  <data name="MenuFileRefresh"><value>Refresh</value></data>
+  <data name="MenuFileExit"><value>Exit</value></data>
+  <data name="MenuHelp"><value>Help</value></data>
+  <data name="MenuHelpContents"><value>Contents (F1)</value></data>
+  <data name="MenuHelpAbout"><value>About</value></data>
+  <data name="MenuSettings"><value>Settings</value></data>
+  <data name="MenuMonitorDiagnostics"><value>Monitor Diagnostics</value></data>
+
+  <data name="GroupAdapters"><value>Video Adapters</value></data>
+  <data name="GroupMonitors"><value>Monitors</value></data>
+  <data name="GroupModes"><value>Available Display Modes</value></data>
+  <data name="GroupApis"><value>Graphics APIs</value></data>
+  <data name="GroupIssues"><value>Detected Configuration Issues</value></data>
+  <data name="GroupTopology"><value>Multi-Monitor Topology</value></data>
+  <data name="GroupSensors"><value>Live GPU Sensors</value></data>
+  <data name="GroupPlot"><value>Real-time Plot</value></data>
+  <data name="SensorsChartPicker"><value>Plot sensor:</value></data>
+  <data name="SensorsChartWaiting"><value>Collecting history… (values appear after several refresh cycles)</value></data>
+  <data name="SensorsChartPickSensor"><value>Select a sensor in the list above.</value></data>
+
+  <data name="ColumnName"><value>Name</value></data>
+  <data name="ColumnVendor"><value>Vendor</value></data>
+  <data name="ColumnDriver"><value>Driver</value></data>
+  <data name="ColumnDate"><value>Date</value></data>
+  <data name="ColumnMemory"><value>Memory</value></data>
+  <data name="ColumnResolution"><value>Resolution</value></data>
+  <data name="ColumnRefresh"><value>Refresh (Hz)</value></data>
+  <data name="ColumnSerial"><value>Serial</value></data>
+  <data name="ColumnSize"><value>Physical Size</value></data>
+  <data name="ColumnPreferred"><value>Preferred</value></data>
+  <data name="ColumnMaxHz"><value>Max Hz</value></data>
+  <data name="ColumnWidth"><value>Width</value></data>
+  <data name="ColumnHeight"><value>Height</value></data>
+  <data name="ColumnBpp"><value>Bits/Pixel</value></data>
+  <data name="ColumnAdapter"><value>Adapter</value></data>
+  <data name="ColumnSeverity"><value>Severity</value></data>
+  <data name="ColumnMessage"><value>Message</value></data>
+
+  <data name="DiagLaunch"><value>Launch Fullscreen Diagnostics</value></data>
+  <data name="DiagHint"><value>Fullscreen test patterns: solid colors, contrast steps, checkerboard, geometry grid, color bars and stuck-pixel cycle. Hotkeys: 1-9/0/P — pattern, ←/→ — switch, H — hide overlay, Esc — close.</value></data>
+
+  <data name="SettingsLanguage"><value>Interface language</value></data>
+  <data name="SettingsTheme"><value>Theme</value></data>
+  <data name="SettingsThemeLight"><value>Light</value></data>
+  <data name="SettingsThemeDark"><value>Dark</value></data>
+  <data name="SettingsAutoRefresh"><value>Auto-refresh interval (sec)</value></data>
+  <data name="SettingsShowPlot"><value>Show real-time plot</value></data>
+  <data name="SettingsExportLocation"><value>Default export folder</value></data>
+  <data name="SettingsApply"><value>Apply</value></data>
+
+  <data name="ReportTitle"><value>V&amp;M Viewer — Report</value></data>
+  <data name="ReportSaved"><value>Report saved to:</value></data>
+
+  <data name="HelpTitle"><value>Help</value></data>
+  <data name="HelpClose"><value>Close</value></data>
+
+  <data name="IssueNonNativeRes"><value>Current resolution does not match the monitor's preferred (native) mode.</value></data>
+  <data name="IssueLowRefresh"><value>Current refresh rate is below 60 Hz — visual fatigue is possible.</value></data>
+  <data name="IssueGenericDriver"><value>Generic 'Microsoft Basic Display Adapter' driver detected — install the vendor driver.</value></data>
+  <data name="IssueDriverOld"><value>Driver is older than 12 months — consider updating.</value></data>
+
+  <data name="ToolReport"><value>Report</value></data>
+  <data name="ToolRefresh"><value>Refresh (F5)</value></data>
+  <data name="ToolDiagnostics"><value>Diagnostics (F2)</value></data>
+  <data name="ToolHelp"><value>Help (F1)</value></data>
+
+  <data name="NavAdapters"><value>Display Adapters</value></data>
+  <data name="NavMonitors"><value>Monitors</value></data>
+  <data name="NavDesktop"><value>Desktop</value></data>
+  <data name="NavVideoModes"><value>Video Modes</value></data>
+  <data name="NavOpenGl"><value>OpenGL</value></data>
+  <data name="NavDirectX"><value>DirectX</value></data>
+  <data name="NavVulkan"><value>Vulkan</value></data>
+  <data name="NavSensors"><value>Sensors</value></data>
+  <data name="NavDiagnostics"><value>Monitor Diagnostics</value></data>
+  <data name="NavSettings"><value>Settings</value></data>
+
+  <data name="ColumnField"><value>Field</value></data>
+  <data name="ColumnValue"><value>Value</value></data>
+
+  <data name="SettingsAutoExpand"><value>Auto-expand navigation tree on startup</value></data>
+
+  <data name="CatComputer"><value>Computer Summary</value></data>
+  <data name="CatDisplaySummary"><value>Display Summary</value></data>
+  <data name="CatPrimaryAdapter"><value>Primary Display Adapter</value></data>
+  <data name="CatDeviceDescription"><value>Device Description</value></data>
+  <data name="CatIdentification"><value>Adapter Identification</value></data>
+  <data name="CatArchitecture"><value>Architecture</value></data>
+  <data name="CatMemory"><value>Memory</value></data>
+  <data name="CatDriver"><value>Driver</value></data>
+  <data name="CatApiSupport"><value>API Support</value></data>
+  <data name="CatUtilization"><value>Utilization</value></data>
+  <data name="CatManufacturer"><value>Graphics Processor Manufacturer</value></data>
+  <data name="CatMonitor"><value>Monitor</value></data>
+  <data name="CatMonitorIdentity"><value>Monitor Identification</value></data>
+  <data name="CatPhysical"><value>Physical</value></data>
+  <data name="CatConnection"><value>Connection</value></data>
+  <data name="CatEdid"><value>EDID Data</value></data>
+  <data name="CatCapabilities"><value>Capabilities</value></data>
+  <data name="CatColor"><value>Color Characteristics (xy)</value></data>
+  <data name="CatSupportedTimings"><value>Supported Timings</value></data>
+  <data name="CatDesktop"><value>Desktop</value></data>
+  <data name="CatVideoModes"><value>Video Modes</value></data>
+  <data name="CatOpenGl"><value>OpenGL</value></data>
+  <data name="CatRelatedAdapter"><value>Related Display Adapter</value></data>
+  <data name="CatDirectX"><value>DirectX</value></data>
+  <data name="CatFeatureLevels"><value>Direct3D Feature Levels</value></data>
+  <data name="CatVulkan"><value>Vulkan</value></data>
+
+  <data name="BusIntegrated"><value>Integrated:</value></data>
+  <data name="BusPciExpress"><value>PCI Express:</value></data>
+  <data name="BusAdapter"><value>Adapter:</value></data>
+
+  <data name="FieldOs"><value>Operating System</value></data>
+  <data name="FieldBitness"><value>Bitness</value></data>
+  <data name="FieldMachine"><value>Computer Name</value></data>
+  <data name="FieldUser"><value>User Name</value></data>
+  <data name="FieldProcessors"><value>Logical Processors</value></data>
+  <data name="FieldAppVersion"><value>Application</value></data>
+  <data name="FieldAdapterCount"><value>Display Adapters</value></data>
+  <data name="FieldMonitorCount"><value>Attached Monitors</value></data>
+  <data name="FieldDevice"><value>Device Description</value></data>
+  <data name="FieldVendor"><value>Vendor</value></data>
+  <data name="FieldDriver"><value>Driver Version</value></data>
+  <data name="FieldDriverDate"><value>Driver Date</value></data>
+  <data name="FieldDriverVersion"><value>Driver Version</value></data>
+  <data name="FieldInfFile"><value>INF Filename</value></data>
+  <data name="FieldInstalledDriver"><value>Installed Drivers</value></data>
+  <data name="FieldAdapterCompat"><value>Adapter Compatibility</value></data>
+  <data name="FieldArchitecture"><value>Architecture</value></data>
+  <data name="FieldCodename"><value>Codename</value></data>
+  <data name="FieldFamily"><value>Product Family</value></data>
+  <data name="FieldFabProcess"><value>Fab Process</value></data>
+  <data name="FieldVideoArch"><value>Video Architecture (WMI)</value></data>
+  <data name="FieldVideoProcessor"><value>Video Processor</value></data>
+  <data name="FieldName"><value>Name</value></data>
+  <data name="FieldPnpId"><value>PNP Device ID</value></data>
+  <data name="FieldPciVendor"><value>PCI Vendor ID</value></data>
+  <data name="FieldPciDevice"><value>PCI Device ID</value></data>
+  <data name="FieldPciSubsysVendor"><value>PCI Subsystem Vendor</value></data>
+  <data name="FieldPciSubsysDevice"><value>PCI Subsystem Device</value></data>
+  <data name="FieldPciRevision"><value>PCI Revision</value></data>
+  <data name="FieldMemory"><value>Memory</value></data>
+  <data name="FieldDedicatedVram"><value>Dedicated VRAM</value></data>
+  <data name="FieldSharedMem"><value>Shared System Memory</value></data>
+  <data name="FieldDedSysMem"><value>Dedicated System Memory</value></data>
+  <data name="FieldMemoryType"><value>Memory Type (inferred)</value></data>
+  <data name="FieldCurrentMode"><value>Current Mode</value></data>
+  <data name="FieldCompany"><value>Company Name</value></data>
+  <data name="FieldModel"><value>Model / Product Code</value></data>
+  <data name="FieldSerial"><value>Serial Number</value></data>
+  <data name="FieldYearOfMfg"><value>Year of Manufacture</value></data>
+  <data name="FieldInstance"><value>Instance Path</value></data>
+  <data name="FieldSize"><value>Display Size</value></data>
+  <data name="FieldWidth"><value>Image Width</value></data>
+  <data name="FieldHeight"><value>Image Height</value></data>
+  <data name="FieldDiagonal"><value>Diagonal</value></data>
+  <data name="FieldPreferred"><value>Preferred Resolution</value></data>
+  <data name="FieldPixelDensity"><value>Pixel Density</value></data>
+  <data name="FieldInterface"><value>Interface</value></data>
+  <data name="FieldActive"><value>Active</value></data>
+  <data name="FieldEdidVersion"><value>EDID Version</value></data>
+  <data name="FieldChecksum"><value>Checksum</value></data>
+  <data name="FieldSignalType"><value>Signal Type</value></data>
+  <data name="FieldDigitalInterface"><value>Digital Interface</value></data>
+  <data name="FieldColorBitDepth"><value>Color Bit Depth</value></data>
+  <data name="FieldGamma"><value>Gamma</value></data>
+  <data name="FieldHFreqRange"><value>Horizontal Frequency Range</value></data>
+  <data name="FieldVFreqRange"><value>Vertical Frequency Range</value></data>
+  <data name="FieldMaxPixelClock"><value>Maximum Pixel Clock</value></data>
+  <data name="FieldExtensions"><value>EDID Extension Blocks</value></data>
+  <data name="FieldMonitorNameEdid"><value>Monitor Name (EDID)</value></data>
+  <data name="FieldMonitorSerialEdid"><value>Serial String (EDID)</value></data>
+  <data name="FieldPrimary"><value>Primary Monitor</value></data>
+  <data name="FieldVirtualDesktop"><value>Virtual Desktop Size</value></data>
+  <data name="FieldDeviceName"><value>Device Name</value></data>
+  <data name="FieldPosition"><value>Position</value></data>
+  <data name="FieldBounds"><value>Bounds</value></data>
+  <data name="FieldWorkArea"><value>Work Area</value></data>
+  <data name="FieldDeviceCount"><value>Display Devices</value></data>
+  <data name="FieldModeCount"><value>Total Reported Modes</value></data>
+  <data name="FieldAttached"><value>Attached to Desktop</value></data>
+  <data name="FieldStatus"><value>Status</value></data>
+  <data name="MonitorsNone"><value>No EDID-enabled monitors detected</value></data>
+</root>

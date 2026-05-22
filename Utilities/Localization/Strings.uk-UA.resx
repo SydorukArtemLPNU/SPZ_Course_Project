@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <data name="AppTitle"><value>V&amp;M Viewer</value></data>
+
+  <data name="TabOverview"><value>Огляд</value></data>
+  <data name="TabDisplay"><value>Дисплей</value></data>
+  <data name="TabDiagnostics"><value>Діагностика монітора</value></data>
+  <data name="TabSettings"><value>Налаштування</value></data>
+
+  <data name="MenuFile"><value>Файл</value></data>
+  <data name="MenuFileSaveReport"><value>Зберегти звіт...</value></data>
+  <data name="MenuFileRefresh"><value>Оновити</value></data>
+  <data name="MenuFileExit"><value>Вихід</value></data>
+  <data name="MenuHelp"><value>Довідка</value></data>
+  <data name="MenuHelpContents"><value>Зміст (F1)</value></data>
+  <data name="MenuHelpAbout"><value>Про програму</value></data>
+  <data name="MenuSettings"><value>Налаштування</value></data>
+  <data name="MenuMonitorDiagnostics"><value>Діагностика моніторів</value></data>
+
+  <data name="GroupAdapters"><value>Відеоадаптери</value></data>
+  <data name="GroupMonitors"><value>Монітори</value></data>
+  <data name="GroupModes"><value>Доступні режими дисплея</value></data>
+  <data name="GroupApis"><value>Графічні API</value></data>
+  <data name="GroupIssues"><value>Виявлені проблеми конфігурації</value></data>
+  <data name="GroupTopology"><value>Топологія мультимоніторної конфігурації</value></data>
+  <data name="GroupSensors"><value>Сенсори GPU у реальному часі</value></data>
+  <data name="GroupPlot"><value>Графік у реальному часі</value></data>
+  <data name="SensorsChartPicker"><value>Сенсор для графіка:</value></data>
+  <data name="SensorsChartWaiting"><value>Збір історії… (точки з’являться після кількох циклів оновлення)</value></data>
+  <data name="SensorsChartPickSensor"><value>Оберіть сенсор у списку вище.</value></data>
+
+  <data name="ColumnName"><value>Назва</value></data>
+  <data name="ColumnVendor"><value>Виробник</value></data>
+  <data name="ColumnDriver"><value>Драйвер</value></data>
+  <data name="ColumnDate"><value>Дата</value></data>
+  <data name="ColumnMemory"><value>Пам'ять</value></data>
+  <data name="ColumnResolution"><value>Роздільна здатність</value></data>
+  <data name="ColumnRefresh"><value>Частота (Гц)</value></data>
+  <data name="ColumnSerial"><value>Серійний №</value></data>
+  <data name="ColumnSize"><value>Фіз. розмір</value></data>
+  <data name="ColumnPreferred"><value>Рекомендов.</value></data>
+  <data name="ColumnMaxHz"><value>Макс. Гц</value></data>
+  <data name="ColumnWidth"><value>Ширина</value></data>
+  <data name="ColumnHeight"><value>Висота</value></data>
+  <data name="ColumnBpp"><value>Біт/піксель</value></data>
+  <data name="ColumnAdapter"><value>Адаптер</value></data>
+  <data name="ColumnSeverity"><value>Рівень</value></data>
+  <data name="ColumnMessage"><value>Повідомлення</value></data>
+
+  <data name="DiagLaunch"><value>Запустити повноекранну діагностику</value></data>
+  <data name="DiagHint"><value>Повноекранні тестові патерни: суцільні кольори, ступінчастий контраст, шахівка, геометрична сітка, кольорові смуги та цикл "застряглі пікселі". Гарячі клавіші: 1-9/0/P — патерн, ←/→ — перемикання, H — приховати підказку, Esc — закрити.</value></data>
+
+  <data name="SettingsLanguage"><value>Мова інтерфейсу</value></data>
+  <data name="SettingsTheme"><value>Тема оформлення</value></data>
+  <data name="SettingsThemeLight"><value>Світла</value></data>
+  <data name="SettingsThemeDark"><value>Темна</value></data>
+  <data name="SettingsAutoRefresh"><value>Інтервал авто-оновлення (сек)</value></data>
+  <data name="SettingsShowPlot"><value>Показувати графік у реальному часі</value></data>
+  <data name="SettingsExportLocation"><value>Тека експорту звітів за замовч.</value></data>
+  <data name="SettingsApply"><value>Застосувати</value></data>
+
+  <data name="ReportTitle"><value>V&amp;M Viewer — звіт</value></data>
+  <data name="ReportSaved"><value>Звіт збережено у:</value></data>
+
+  <data name="HelpTitle"><value>Довідка</value></data>
+  <data name="HelpClose"><value>Закрити</value></data>
+
+  <data name="IssueNonNativeRes"><value>Поточна роздільна здатність не відповідає нативній (рекомендованій) монітором.</value></data>
+  <data name="IssueLowRefresh"><value>Поточна частота оновлення нижча за 60 Гц — можлива зорова втома.</value></data>
+  <data name="IssueGenericDriver"><value>Виявлено generic-драйвер "Microsoft Basic Display Adapter" — встановіть драйвер виробника.</value></data>
+  <data name="IssueDriverOld"><value>Драйвер старіший за 12 місяців — рекомендується оновити.</value></data>
+
+  <data name="ToolReport"><value>Звіт</value></data>
+  <data name="ToolRefresh"><value>Оновити (F5)</value></data>
+  <data name="ToolDiagnostics"><value>Діагностика (F2)</value></data>
+  <data name="ToolHelp"><value>Довідка (F1)</value></data>
+
+  <data name="NavAdapters"><value>Відеоадаптери</value></data>
+  <data name="NavMonitors"><value>Монітори</value></data>
+  <data name="NavDesktop"><value>Робочий стіл</value></data>
+  <data name="NavVideoModes"><value>Відеорежими</value></data>
+  <data name="NavOpenGl"><value>OpenGL</value></data>
+  <data name="NavDirectX"><value>DirectX</value></data>
+  <data name="NavVulkan"><value>Vulkan</value></data>
+  <data name="NavSensors"><value>Сенсори</value></data>
+  <data name="NavDiagnostics"><value>Діагностика моніторів</value></data>
+  <data name="NavSettings"><value>Налаштування</value></data>
+
+  <data name="ColumnField"><value>Поле</value></data>
+  <data name="ColumnValue"><value>Значення</value></data>
+
+  <data name="SettingsAutoExpand"><value>Автоматично розгортати дерево навігації при старті</value></data>
+
+  <data name="CatComputer"><value>Огляд комп'ютера</value></data>
+  <data name="CatDisplaySummary"><value>Огляд відеосистеми</value></data>
+  <data name="CatPrimaryAdapter"><value>Основний відеоадаптер</value></data>
+  <data name="CatDeviceDescription"><value>Опис пристрою</value></data>
+  <data name="CatIdentification"><value>Ідентифікація адаптера</value></data>
+  <data name="CatArchitecture"><value>Архітектура</value></data>
+  <data name="CatMemory"><value>Пам'ять</value></data>
+  <data name="CatDriver"><value>Драйвер</value></data>
+  <data name="CatApiSupport"><value>Підтримка API</value></data>
+  <data name="CatUtilization"><value>Завантаженість</value></data>
+  <data name="CatManufacturer"><value>Виробник графічного процесора</value></data>
+  <data name="CatMonitor"><value>Монітор</value></data>
+  <data name="CatMonitorIdentity"><value>Ідентифікація монітора</value></data>
+  <data name="CatPhysical"><value>Фізичні характеристики</value></data>
+  <data name="CatConnection"><value>З'єднання</value></data>
+  <data name="CatEdid"><value>Дані EDID</value></data>
+  <data name="CatCapabilities"><value>Можливості</value></data>
+  <data name="CatColor"><value>Колірні координати (xy)</value></data>
+  <data name="CatSupportedTimings"><value>Підтримувані тайминги</value></data>
+  <data name="CatDesktop"><value>Робочий стіл</value></data>
+  <data name="CatVideoModes"><value>Відеорежими</value></data>
+  <data name="CatOpenGl"><value>OpenGL</value></data>
+  <data name="CatRelatedAdapter"><value>Пов'язаний адаптер</value></data>
+  <data name="CatDirectX"><value>DirectX</value></data>
+  <data name="CatFeatureLevels"><value>Direct3D Feature Levels</value></data>
+  <data name="CatVulkan"><value>Vulkan</value></data>
+
+  <data name="BusIntegrated"><value>Інтегрована:</value></data>
+  <data name="BusPciExpress"><value>PCI Express:</value></data>
+  <data name="BusAdapter"><value>Адаптер:</value></data>
+
+  <data name="FieldOs"><value>Операційна система</value></data>
+  <data name="FieldBitness"><value>Розрядність</value></data>
+  <data name="FieldMachine"><value>Ім'я комп'ютера</value></data>
+  <data name="FieldUser"><value>Користувач</value></data>
+  <data name="FieldProcessors"><value>Логічних процесорів</value></data>
+  <data name="FieldAppVersion"><value>Програма</value></data>
+  <data name="FieldAdapterCount"><value>Кількість відеоадаптерів</value></data>
+  <data name="FieldMonitorCount"><value>Кількість моніторів</value></data>
+  <data name="FieldDevice"><value>Опис пристрою</value></data>
+  <data name="FieldVendor"><value>Виробник</value></data>
+  <data name="FieldDriver"><value>Версія драйвера</value></data>
+  <data name="FieldDriverDate"><value>Дата драйвера</value></data>
+  <data name="FieldDriverVersion"><value>Версія драйвера</value></data>
+  <data name="FieldInfFile"><value>INF-файл</value></data>
+  <data name="FieldInstalledDriver"><value>Установлені драйвери</value></data>
+  <data name="FieldAdapterCompat"><value>Сумісність адаптера</value></data>
+  <data name="FieldArchitecture"><value>Архітектура</value></data>
+  <data name="FieldCodename"><value>Кодова назва</value></data>
+  <data name="FieldFamily"><value>Сімейство продукту</value></data>
+  <data name="FieldFabProcess"><value>Технологічний процес</value></data>
+  <data name="FieldVideoArch"><value>Відеоархітектура (WMI)</value></data>
+  <data name="FieldVideoProcessor"><value>Відеопроцесор</value></data>
+  <data name="FieldName"><value>Назва</value></data>
+  <data name="FieldPnpId"><value>PNP Device ID</value></data>
+  <data name="FieldPciVendor"><value>PCI Vendor ID</value></data>
+  <data name="FieldPciDevice"><value>PCI Device ID</value></data>
+  <data name="FieldPciSubsysVendor"><value>PCI Subsystem Vendor</value></data>
+  <data name="FieldPciSubsysDevice"><value>PCI Subsystem Device</value></data>
+  <data name="FieldPciRevision"><value>PCI Revision</value></data>
+  <data name="FieldMemory"><value>Пам'ять</value></data>
+  <data name="FieldDedicatedVram"><value>Виділена відеопам'ять</value></data>
+  <data name="FieldSharedMem"><value>Спільна системна пам'ять</value></data>
+  <data name="FieldDedSysMem"><value>Виділена системна пам'ять</value></data>
+  <data name="FieldMemoryType"><value>Тип пам'яті (оцінка)</value></data>
+  <data name="FieldCurrentMode"><value>Поточний режим</value></data>
+  <data name="FieldCompany"><value>Назва компанії</value></data>
+  <data name="FieldModel"><value>Модель / Код продукту</value></data>
+  <data name="FieldSerial"><value>Серійний номер</value></data>
+  <data name="FieldYearOfMfg"><value>Рік виготовлення</value></data>
+  <data name="FieldInstance"><value>Instance Path</value></data>
+  <data name="FieldSize"><value>Розмір дисплея</value></data>
+  <data name="FieldWidth"><value>Ширина зображення</value></data>
+  <data name="FieldHeight"><value>Висота зображення</value></data>
+  <data name="FieldDiagonal"><value>Діагональ</value></data>
+  <data name="FieldPreferred"><value>Рекомендована роздільна здатність</value></data>
+  <data name="FieldPixelDensity"><value>Щільність пікселів</value></data>
+  <data name="FieldInterface"><value>Інтерфейс</value></data>
+  <data name="FieldActive"><value>Активний</value></data>
+  <data name="FieldEdidVersion"><value>Версія EDID</value></data>
+  <data name="FieldChecksum"><value>Контрольна сума</value></data>
+  <data name="FieldSignalType"><value>Тип сигналу</value></data>
+  <data name="FieldDigitalInterface"><value>Цифровий інтерфейс</value></data>
+  <data name="FieldColorBitDepth"><value>Глибина кольору</value></data>
+  <data name="FieldGamma"><value>Гамма</value></data>
+  <data name="FieldHFreqRange"><value>Діапазон H-частот</value></data>
+  <data name="FieldVFreqRange"><value>Діапазон V-частот</value></data>
+  <data name="FieldMaxPixelClock"><value>Макс. піксельний clock</value></data>
+  <data name="FieldExtensions"><value>Розширювальні блоки EDID</value></data>
+  <data name="FieldMonitorNameEdid"><value>Назва монітора (EDID)</value></data>
+  <data name="FieldMonitorSerialEdid"><value>Серійний рядок (EDID)</value></data>
+  <data name="FieldPrimary"><value>Основний монітор</value></data>
+  <data name="FieldVirtualDesktop"><value>Розмір віртуального робочого столу</value></data>
+  <data name="FieldDeviceName"><value>Ім'я пристрою</value></data>
+  <data name="FieldPosition"><value>Позиція</value></data>
+  <data name="FieldBounds"><value>Межі</value></data>
+  <data name="FieldWorkArea"><value>Робоча область</value></data>
+  <data name="FieldDeviceCount"><value>Дисплейних пристроїв</value></data>
+  <data name="FieldModeCount"><value>Усього режимів</value></data>
+  <data name="FieldAttached"><value>Під'єднано до робочого столу</value></data>
+  <data name="FieldStatus"><value>Статус</value></data>
+  <data name="MonitorsNone"><value>Моніторів з EDID не виявлено</value></data>
+</root>
